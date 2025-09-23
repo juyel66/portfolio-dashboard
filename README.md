@@ -5,6 +5,10 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 First, run the development server:
 
 ```bash
+```dot env
+NEXT_PUBLIC_BASE_API="http://localhost:8080/api"
+NEXT_PUBLIC_USER_EMAIL="mdjuyelrana.com.bd1@gmail.com"
+
 npm run dev
 # or
 yarn dev
