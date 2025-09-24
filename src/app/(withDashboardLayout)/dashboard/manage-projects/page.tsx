@@ -36,6 +36,7 @@ const ManageProjectPage = () => {
         setLoading(true)
         const projectsData = await getAllProject()
         setProjects(projectsData)
+        console.log('Fetch data is : ',projectsData)
       } catch (err) {
         setError("Failed to load projects")
         console.error(err)

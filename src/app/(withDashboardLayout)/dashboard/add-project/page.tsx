@@ -41,7 +41,7 @@ export default function AddProject() {
       const image = data.image[0];
       const newFormData = new FormData();
       newFormData.append("file", image);
-      newFormData.append("upload_preset", "humayunkabir");
+      newFormData.append("upload_preset", "JUYEL");
 
       const response = await axios.post(
         "https://api.cloudinary.com/v1_1/dn7oeugls/image/upload",

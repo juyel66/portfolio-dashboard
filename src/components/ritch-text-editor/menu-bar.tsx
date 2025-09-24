@@ -81,6 +81,7 @@ const MenuBar = ({ editor }:{editor: Editor | null}) => {
       onClick: () => editor.chain().focus().toggleHighlight().run(),
       preesed: editor.isActive("highlight"),
     },
+    
   ];
 
   return (
